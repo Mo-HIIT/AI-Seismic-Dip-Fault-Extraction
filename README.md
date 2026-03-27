@@ -1,4 +1,4 @@
-# Seismic Attribute Extraction Suite
+# AI Seismic Dip & Fault Extraction
 
 Advanced seismic dip and azimuth analysis using industry-standard Weighted Structural Tensor method. This project transforms raw seismic data into detailed geological maps that reveal rock layer orientations, dip angles, and structural features through sophisticated mathematical analysis.
 
